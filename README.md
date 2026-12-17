@@ -36,22 +36,12 @@ At [@BuildEmpire](https://github.com/BuildEmpire) my work is mainly Totara and M
 
 ### 🧰 Tech I use
 
-<p align="center">
-  <b>Languages</b><br/>
-  <img alt="PHP, Python, TypeScript, JavaScript, HTML, Sass" src="https://skillicons.dev/icons?i=php,py,ts,js,html,sass&theme=dark" />
-</p>
-<p align="center">
-  <b>Backend</b><br/>
-  <img alt="Laravel, Node.js, Express, discord.js" src="https://skillicons.dev/icons?i=laravel,nodejs,express,discordjs&theme=dark" />
-</p>
-<p align="center">
-  <b>Frontend</b><br/>
-  <img alt="Vue, Angular, React, Tailwind, Bootstrap, Vite" src="https://skillicons.dev/icons?i=vue,angular,react,tailwind,bootstrap,vite&theme=dark" />
-</p>
-<p align="center">
-  <b>Data and DevOps</b><br/>
-  <img alt="PostgreSQL, Redis, SQLite, Docker, GitHub Actions" src="https://skillicons.dev/icons?i=postgres,redis,sqlite,docker,githubactions&theme=dark" />
-</p>
+| Area | Stack |
+| :-- | :-- |
+| **Languages** | <img height="36" alt="PHP, Python, TypeScript, JavaScript, HTML, Sass" src="https://skillicons.dev/icons?i=php,py,ts,js,html,sass&theme=dark" /> |
+| **Backend** | <img height="36" alt="Laravel, Node.js, Express, discord.js" src="https://skillicons.dev/icons?i=laravel,nodejs,express,discordjs&theme=dark" /> |
+| **Frontend** | <img height="36" alt="Vue, Angular, React, Tailwind, Bootstrap, Vite" src="https://skillicons.dev/icons?i=vue,angular,react,tailwind,bootstrap,vite&theme=dark" /> |
+| **Data &amp; DevOps** | <img height="36" alt="PostgreSQL, Redis, SQLite, Docker, GitHub Actions" src="https://skillicons.dev/icons?i=postgres,redis,sqlite,docker,githubactions&theme=dark" /> |
 
 ### 🐍 Contributions
 
