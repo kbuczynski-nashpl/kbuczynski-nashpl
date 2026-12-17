@@ -17,7 +17,7 @@
 - 🎓 Mostly **Totara** & **Moodle** at work, plus **Laravel**
 - 🧱 In my own projects: **Laravel** with **Vue** on the front end
 - 🐍 After hours I reach for **Python** too, mostly for Discord bots and scripts
-- 🎮 Off the clock it's **World of Warcraft** (Mythic+ and the auction house), with an older soft spot for The Binding of Isaac
+- 🎮 Off the clock it's video games and card games such as **Magic: The Gathering**
 - 📍 Manchester, UK
 
 ### 🏢 At work
