@@ -37,9 +37,20 @@ At [@BuildEmpire](https://github.com/BuildEmpire) my work is mainly Totara and M
 ### 🧰 Tech I use
 
 <p align="center">
-  <img alt="Backend" src="https://skillicons.dev/icons?i=php,laravel,python,nodejs&theme=dark" /><br/>
-  <img alt="Frontend" src="https://skillicons.dev/icons?i=vue,ts,angular,react,tailwind&theme=dark" /><br/>
-  <img alt="Data and infrastructure" src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,aws,githubactions&theme=dark" />
+  <b>Languages</b><br/>
+  <img alt="PHP, Python, TypeScript, JavaScript, HTML, Sass" src="https://skillicons.dev/icons?i=php,py,ts,js,html,sass&theme=dark" />
+</p>
+<p align="center">
+  <b>Backend</b><br/>
+  <img alt="Laravel, Node.js, Express, discord.js" src="https://skillicons.dev/icons?i=laravel,nodejs,express,discordjs&theme=dark" />
+</p>
+<p align="center">
+  <b>Frontend</b><br/>
+  <img alt="Vue, Angular, React, Tailwind, Bootstrap, Vite" src="https://skillicons.dev/icons?i=vue,angular,react,tailwind,bootstrap,vite&theme=dark" />
+</p>
+<p align="center">
+  <b>Data and DevOps</b><br/>
+  <img alt="PostgreSQL, Redis, SQLite, Docker, GitHub Actions" src="https://skillicons.dev/icons?i=postgres,redis,sqlite,docker,githubactions&theme=dark" />
 </p>
 
 ### 🐍 Contributions
