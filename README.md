@@ -34,20 +34,6 @@ At [@BuildEmpire](https://github.com/BuildEmpire) my work is mainly Totara and M
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
 </p>
 
-### 🔭 Tinkering with (privately, for now)
-
-| | What | Built with |
-| :-: | --- | --- |
-| 📈 | A web app that turns in-game market data into stats and charts, so I can see what actually sells | Laravel · Inertia · Vue 3 · Tailwind · PostgreSQL · Redis · Chart.js |
-| 🤖 | A Discord bot that answers my guild's questions about who can craft what, via slash commands or plain chat | Python · discord.py · aiohttp · Docker · GitHub Actions |
-
-What I've taken from them so far:
-
-- ⚡ **Inertia + Vue** makes a Laravel app feel like a SPA without building and maintaining a separate API
-- 🗂️ **One Postgres schema per dataset** keeps data that must never mix fully apart, with no extra checks in the queries
-- 🧪 **Typed Python** (mypy, ruff, pytest, uv) makes a small bot much easier to come back to
-- 🐳 **Docker + manual deploys from CI**: every push is tested, and nothing ships until I choose to
-
 ### 🧰 Tech I use
 
 <p align="center">
