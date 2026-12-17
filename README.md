@@ -1,76 +1,65 @@
-### Hi there 👋
-## I'm Krzysztof Buczynski.
-<p align="left">
-<a href="https://www.linkedin.com/in/krzysztof-buczynski-59008b152" target="_blank">
-  <img align="center" alt="Krzysztof Buczynski | Linkedin" width="20px" src="https://github.com/SatYu26/SatYu26/blob/master/Assets/Linkedin.svg" />
-</a> &nbsp;&nbsp;
-<a href="https://twitter.com/NashPL" target="_blank">
-  <img align="center" alt="Krzysztof buczynski | Twitter" width="20px" src="https://github.com/SatYu26/SatYu26/blob/master/Assets/Twitter.svg" />
-</a> &nbsp;&nbsp;
-<a href="mailto:nash25pl@gmail.com" >
-  <img align="center" alt="Krzysztof Buczynski | Gmail" width="20px" src="https://github.com/SatYu26/SatYu26/blob/master/Assets/Gmail.svg" />
-</a> &nbsp;&nbsp;
-<a href="https://discord.com/users/241311218399182849">  
-  <img align="center" alt="Krzysztof Buczynski | Discord" width="20px" src="https://discord.com/assets/3437c10597c1526c3dbd98c737c2bcae.svg" />
-</a>
-&nbsp;&nbsp;
+<img width="100%" alt="Krzysztof Buczynski" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1f2937,100:4f46e5&text=Krzysztof%20Buczynski&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=PHP%20%C2%B7%20Laravel%20%C2%B7%20Vue&descAlignY=60&descSize=18" />
+
+<p align="center">
+  <img width="100%" alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=900&color=818CF8&center=true&vCenter=true&width=1000&lines=PHP+developer+%40+BuildEmpire;Laravel+on+the+back%2C+Vue+on+the+front;Building+tools+for+the+games+I+play;Based+in+Manchester%2C+UK" />
 </p>
 
-### 💻 &nbsp;About Me 
-
-<p align=left>
-PHP Developer, Simple Person, Deep Thinker, Typical Nerd, Video Games Lover
+<p align="center">
+  <a href="https://www.linkedin.com/in/krzysztof-buczynski-59008b152"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/NashPL"><img alt="X" src="https://img.shields.io/badge/@NashPL-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://discord.com/users/241311218399182849"><img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+  <a href="mailto:nash25pl@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-- 🤔 &nbsp; Exploring new technologies with in PHP and JavaScript Word.
-- :computer: &nbsp; Working as a PHP developer on verious project. 
+### 👋 About me
 
-### 💻 Stack I Work With
+- 💼 PHP developer at [@BuildEmpire](https://github.com/BuildEmpire)
+- 🧱 Most days it's **Laravel** on the backend and **Vue** on the front
+- 🐍 After hours I reach for **Python** too, mostly for Discord bots and scripts
+- 🎮 Off the clock it's **World of Warcraft** (Mythic+ and the auction house), with an older soft spot for The Binding of Isaac
+- 📍 Manchester, UK
 
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/-Amazon&nbsp;AWS-232F3E?logo=amazonaws&logoColor=white&style=for-the-badge" height="25"/>
-    &nbsp;
-  <img src="https://img.shields.io/badge/-GitHub-232F3E?logo=GitHub&logoColor=white&style=for-the-badge" height="25"/>
-</p>  
-<p align="center">
-  <img src="https://img.shields.io/badge/-JavaScript-232F3E?logo=JavaScript&logoColor=white&style=for-the-badge" height="25"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-HTML-232F3E?logo=HTML5&logoColor=white&style=for-the-badge" height="25"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/CSS-232F3E?style=for-the-badge&logo=css3&logoColor=white" height="25">
-</p> 
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL-232F3E?style=for-the-badge&logo=mysql&logoColor=white" height="25">
-  &nbsp;
-  <img src="https://img.shields.io/badge/Ruby-232F3E?style=for-the-badge&logo=ruby&logoColor=white" height="25">
-  &nbsp;  
-  <img src="https://img.shields.io/badge/PHP-232F3E?style=for-the-badge&logo=php&logoColor=white" height="25">
-  &nbsp;
-  <img src="https://img.shields.io/badge/Vagrant-232F3E?style=for-the-badge&logo=vagrant&logoColor=white" height="25">
+### 🏢 At work
+
+At [@BuildEmpire](https://github.com/BuildEmpire) I work across two kinds of PHP projects:
+
+- 🎓 **Totara & Moodle**: building and extending learning platforms
+- 🧱 **Laravel**: web applications
+
+<p>
+  <img alt="Totara" src="https://img.shields.io/badge/Totara-1D4F91?style=flat-square&logoColor=white">
+  <img alt="Moodle" src="https://img.shields.io/badge/Moodle-F98012?style=flat-square&logo=moodle&logoColor=white">
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
 </p>
+
+### 🔭 Tinkering with (privately, for now)
+
+| | What | Built with |
+| :-: | --- | --- |
+| 📈 | A web app that turns in-game market data into stats and charts, so I can see what actually sells | Laravel · Inertia · Vue 3 · Tailwind · PostgreSQL · Redis · Chart.js |
+| 🤖 | A Discord bot that answers my guild's questions about who can craft what, via slash commands or plain chat | Python · discord.py · aiohttp · Docker · GitHub Actions |
+
+What I've taken from them so far:
+
+- ⚡ **Inertia + Vue** makes a Laravel app feel like a SPA without building and maintaining a separate API
+- 🗂️ **One Postgres schema per dataset** keeps data that must never mix fully apart, with no extra checks in the queries
+- 🧪 **Typed Python** (mypy, ruff, pytest, uv) makes a small bot much easier to come back to
+- 🐳 **Docker + manual deploys from CI**: every push is tested, and nothing ships until I choose to
+
+### 🧰 Tech I use
+
 <p align="center">
-  &nbsp;
-    <img src="https://img.shields.io/badge/phpstorm-232F3E?style=for-the-badge&logo=phpstorm&logoColor=white" height="25">
-  &nbsp;
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-232F3E?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" height="25">
-  &nbsp;
-  <img src="https://img.shields.io/badge/Slack-232F3E?style=for-the-badge&logo=slack&logoColor=white" height="25">
-    &nbsp;
-  <img src="https://img.shields.io/badge/Discord-232F3E?style=for-the-badge&logo=discord&logoColor=white" height="25">
+  <img alt="Backend" src="https://skillicons.dev/icons?i=php,laravel,python,nodejs&theme=dark" /><br/>
+  <img alt="Frontend" src="https://skillicons.dev/icons?i=vue,ts,angular,react,tailwind&theme=dark" /><br/>
+  <img alt="Data and infrastructure" src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,aws,githubactions&theme=dark" />
 </p>
-<br>
-<p  align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">             
-  <br>
-  <table border="0" align="center">
-    <tr border="0">
-      <td width="100%" align="center">
-        <img  align="center"  src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=kbuczynski-nashpl&theme=dark&hide_border=true&no-bg=true&no-frame=true&langs_count=7&hide=java,html&include_forks=true"/>
-      </td>
-    </tr>
-</table>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">             
-<p align="center">
-<img src="https://i.imgur.com/gX6sVbK.jpg" width="auto" height="100"><img src="https://i.imgur.com/gX6sVbK.jpg" width="auto" height="100"><img src="https://i.imgur.com/gX6sVbK.jpg" width="auto" height="100"><img src="https://i.imgur.com/gX6sVbK.jpg" width="auto" height="100">
-</p>
+
+### 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kbuczynski-nashpl/kbuczynski-nashpl/output/github-snake-dark.svg" />
+  <img width="100%" alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/kbuczynski-nashpl/kbuczynski-nashpl/output/github-snake.svg" />
+</picture>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:1f2937,100:4f46e5" />
