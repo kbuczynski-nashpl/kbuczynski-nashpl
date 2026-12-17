@@ -1,7 +1,7 @@
-<img width="100%" alt="Krzysztof Buczynski" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1f2937,100:4f46e5&text=Krzysztof%20Buczynski&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=PHP%20%C2%B7%20Laravel%20%C2%B7%20Vue&descAlignY=60&descSize=18" />
+<img width="100%" alt="Krzysztof Buczynski" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1f2937,100:4f46e5&text=Krzysztof%20Buczynski&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=PHP%20%C2%B7%20Totara%20%C2%B7%20Moodle%20%C2%B7%20Laravel&descAlignY=60&descSize=18" />
 
 <p align="center">
-  <img width="100%" alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=900&color=818CF8&center=true&vCenter=true&width=1000&lines=PHP+developer+%40+BuildEmpire;Laravel+on+the+back%2C+Vue+on+the+front;Building+tools+for+the+games+I+play;Based+in+Manchester%2C+UK" />
+  <img width="100%" alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=900&color=818CF8&center=true&vCenter=true&width=1000&lines=PHP+developer+%40+BuildEmpire;Mostly+Totara+%26+Moodle%2C+plus+Laravel;Building+tools+for+the+games+I+play;Based+in+Manchester%2C+UK" />
 </p>
 
 <p align="center">
@@ -14,14 +14,15 @@
 ### 👋 About me
 
 - 💼 PHP developer at [@BuildEmpire](https://github.com/BuildEmpire)
-- 🧱 Most days it's **Laravel** on the backend and **Vue** on the front
+- 🎓 Mostly **Totara** & **Moodle** at work, plus **Laravel**
+- 🧱 In my own projects: **Laravel** with **Vue** on the front end
 - 🐍 After hours I reach for **Python** too, mostly for Discord bots and scripts
 - 🎮 Off the clock it's **World of Warcraft** (Mythic+ and the auction house), with an older soft spot for The Binding of Isaac
 - 📍 Manchester, UK
 
 ### 🏢 At work
 
-At [@BuildEmpire](https://github.com/BuildEmpire) I work across two kinds of PHP projects:
+At [@BuildEmpire](https://github.com/BuildEmpire) my work is mainly Totara and Moodle, plus Laravel:
 
 - 🎓 **Totara & Moodle**: building and extending learning platforms
 - 🧱 **Laravel**: web applications
